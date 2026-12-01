@@ -236,7 +236,7 @@ After extraction, use the modular B2 pipeline under `scripts/lib/`:
   - Total chunk count is between 350 and 1 200. (The original 800–6 000 bound
     was a guess made before the corpus was measured: the WCA 2030 body text is
     ~108 000 unique words, which yields roughly 430–560 chunks at 200–350 words
-    each — see §0.3 of `improvement_prompt.md`.)
+    each — see §0.3 of `.github/prompts/improvement_prompt.md`.)
   - No chunk exceeds 420 words.
   - Every chunk has a non-empty `sectionTitle`, a positive `printedPage`,
     and `printedPage === pdfPage − 14`.
