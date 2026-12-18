@@ -102,7 +102,7 @@ UI runs) over `tests/fixtures/` and writes `reports/eval-latest.md`.
 | Threshold | Value | Meaning | localStorage override |
 |---|---|---|---|
 | `ENUM_CONFIDENCE_THRESHOLD` | **0.52** | Document search: minimum raw cosine of a chunk's best 200-token window. | `wca_enum_threshold` |
-| `QA_THRESHOLD` | **0.80** | Curated Q&A: minimum question-to-question cosine. | `wca_qa_threshold` |
+| `QA_THRESHOLD` | **0.85** | Curated Q&A: minimum question-to-question cosine. | `wca_qa_threshold` |
 | `LEXICAL_SEMANTIC_FLOOR` | **0.38** | A keyword (BM25) answer also needs this semantic score, unless the query is only domain vocabulary. | — |
 | `CONFIDENCE_THRESHOLD` | 0.42 | Lookup mode (not used by the main cascade). | `wca_threshold` |
 
@@ -115,8 +115,9 @@ justify each value:
 
 - **Semantic threshold 0.52** is the lowest value that refuses all 60 tuning questions (the highest-scoring
   one reaches 0.505). Recall@5 of the document tier alone is 87.9 % at 0.52 against 90.0 % at 0.30.
-- **Q&A threshold 0.80:** at the former 0.60 a related but different curated row answered 27 of the 40 new
-  questions with the wrong excerpt (recall@5 70 %); 0.80 gives the best gold recall@5 of the sweep.
+- **Q&A threshold 0.85:** at the former 0.60 a related but different curated row answered 27 of the 40 new
+  questions with the wrong excerpt (recall@5 70 %). With the December 2026 bank, 0.85 gives the best gold
+  recall@5 of the sweep and blocks wrong curated rows that scored 0.80–0.84.
 - **Lexical floor 0.38** is the middle of the 0.34–0.42 plateau (0.30 lets one tuning question through).
 
 **Results** (full cascade): gold recall@5 **94.3 %** (reworded 96.3 %, new 90.0 %, short 95.0 %), recall@1
@@ -136,7 +137,7 @@ limitation.
 
 ```js
 localStorage.setItem('wca_enum_threshold', '0.56')   // stricter document search
-localStorage.setItem('wca_qa_threshold', '0.85')     // stricter curated matches
+localStorage.setItem('wca_qa_threshold', '0.90')     // stricter curated matches
 localStorage.removeItem('wca_enum_threshold')        // restore the default
 ```
 

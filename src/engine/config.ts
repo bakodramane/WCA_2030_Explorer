@@ -22,9 +22,12 @@ export const ENUM_CONFIDENCE_THRESHOLD = 0.52;
 /**
  * Curated-Q&A tier: minimum question-to-question cosine. localStorage `wca_qa_threshold`.
  * At 0.60 a related but different curated row answered 27 of the 40 new gold questions with the wrong
- * excerpt (recall@5 70 %); 0.80 gives the best gold recall@5 of the sweep (92.9 %, new questions 90 %).
+ * excerpt (recall@5 70 %). 0.80 was best for the pre-December-2026 bank (92.9 %). With the current bank
+ * (WCA2030_qa_bank_final.xlsx) and a gold set reworded from it, 0.85 is best: 91.4 % vs 90.0 % at 0.80,
+ * and it stops three wrong curated rows that scored 0.80–0.84 (e.g. "two types of holdings" → the row on
+ * holder types). Questions between 0.80 and 0.85 fall through to document search.
  */
-export const QA_THRESHOLD = 0.80;
+export const QA_THRESHOLD = 0.85;
 
 /**
  * A lexical (BM25) fallback answer needs the best semantic raw cosine to reach this floor, unless the
