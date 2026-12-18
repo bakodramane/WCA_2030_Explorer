@@ -540,7 +540,7 @@
     {
       "id": "r68",
       "kind": "reworded",
-      "question": "Which themes contain only additional items?",
+      "question": "Which themes are made up solely of additional items?",
       "expectedPrintedPage": 97,
       "expectedParagraphs": [],
       "sourceQuestion": "Which themes have only additional items in the WCA 2030?"

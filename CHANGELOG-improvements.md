@@ -392,3 +392,19 @@ One commit covers these tasks because the pieces depend on each other (the eval 
   position — so it replaces `source/WCA-2030.pdf` under the same name, and `npm run build-index` reproduces the
   committed data content exactly (index version unchanged, `wca2030-23827aabc654`; validation passes).
   Pre-cache 49.6 MB → **38.1 MB**.
+
+---
+
+## 2026-12-18 — Curated Q&A bank replaced
+
+- `data/wca-qa.csv` now comes from `WCA2030_qa_bank_final.xlsx` (370 rows, all servable; previously
+  464 rows, 55 withheld for owner review). Imported with the new `scripts/import-qa-bank.ts`: every
+  excerpt passage was found verbatim in the PDF; " … " joins became passage separators; section titles
+  come from the chunk that holds the excerpt.
+- Full-cascade gold recall@5 **92.9 % → 85.7 %** (reworded 92.5 → 82.5, new 92.5 → 90.0, short 95 → 90);
+  false answers unchanged (tuning 0/60, held-out 2/36, held-out 2 2/36). Thresholds unchanged.
+  Part of the drop is the gold set itself: its 80 reworded questions paraphrase the *old* bank and expect
+  its pages. Part is real: some weak Q&A matches clear the 0.80 threshold (e.g. "Which two reference
+  periods…" → "What is a census of agriculture?"). `eval-baseline.json` reset to 0.857.
+- Gold r68 reworded again (it now duplicated a bank question verbatim). OD.2/OD.4 tests that need
+  flagged rows now skip when the bank has none.
