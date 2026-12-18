@@ -162,7 +162,21 @@ deliberately, with a changelog line.
 
 ---
 
-## 3a. Reviewing curated excerpts
+## 3a. Replacing the curated Q&A bank
+
+The curated bank is maintained in an Excel workbook (`WCA2030_qa_bank_*.xlsx`, sheet `wca_qa_bank`, headers on
+row 3). Export its data rows (row 4 onward) as a JSON array of arrays, then:
+
+```bash
+npx tsx scripts/import-qa-bank.ts rows.json   # rewrites data/wca-qa.csv
+npm run build-qa && npx tsx scripts/write-meta.ts && npm test && npm run build
+```
+
+A row whose excerpt is not verbatim in the PDF is kept but withheld (`needs_owner_review = yes`).
+
+---
+
+## 3b. Reviewing curated excerpts
 
 A curated Q&A row whose excerpt was repaired with low confidence is flagged `needs_owner_review = yes` in
 `data/wca-qa.csv` and is **withheld**: the Q&A tier never serves it, and Learn mode shows a document-search
