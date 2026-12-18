@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Q&A bank: multi-line fields must stay LF (tests compare it byte for byte with qa.json)
+data/*.csv text eol=lf

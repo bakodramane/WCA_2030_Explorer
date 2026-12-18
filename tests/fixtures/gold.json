@@ -4,642 +4,642 @@
     {
       "id": "r01",
       "kind": "reworded",
-      "question": "Which items count as additional items in the WCA 2030?",
+      "question": "Which items does WCA 2030 classify as additional?",
       "expectedPrintedPage": 67,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the additional items?"
+      "sourceQuestion": "What are additional census items?"
     },
     {
       "id": "r02",
       "kind": "reworded",
-      "question": "Explain the census approach that combines a census with administrative data.",
+      "question": "In what way is the third census modality different from the classical and modular ones?",
       "expectedPrintedPage": 7,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the combined administrative data census modality?"
+      "sourceQuestion": "How does the combined modality differ from the classical and modular approaches?"
     },
     {
       "id": "r03",
       "kind": "reworded",
-      "question": "What goals does the agricultural census aim to achieve under the WCA 2030?",
-      "expectedPrintedPage": 5,
+      "question": "What period of agricultural censuses does the WCA 2030 round span?",
+      "expectedPrintedPage": 3,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the three basic objectives of the WCA 2030 agricultural census?"
+      "sourceQuestion": "Which years does WCA 2030 cover?"
     },
     {
       "id": "r04",
       "kind": "reworded",
-      "question": "What data collection method is advised for additional items?",
-      "expectedPrintedPage": 8,
+      "question": "How does integrating censuses and surveys make better use of resources?",
+      "expectedPrintedPage": 7,
       "expectedParagraphs": [],
-      "sourceQuestion": "How should countries generally collect additional items?"
+      "sourceQuestion": "How can an integrated programme save resources?"
     },
     {
       "id": "r05",
       "kind": "reworded",
-      "question": "What became of the 2020 theme on managerial decisions and ownership within the household?",
+      "question": "What technology can be used to collect and analyse census data?",
       "expectedPrintedPage": 8,
       "expectedParagraphs": [],
-      "sourceQuestion": "What happened to the WCA 2020 standalone theme on intrahousehold managerial decisions and ownership?"
+      "sourceQuestion": "Which technologies can support census data collection and analysis?"
     },
     {
       "id": "r06",
       "kind": "reworded",
-      "question": "Which policy fields benefit directly from agricultural census data?",
-      "expectedPrintedPage": 14,
+      "question": "What is the place of the agricultural census within the national system of agricultural statistics?",
+      "expectedPrintedPage": 13,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are examples of policy areas where agricultural census data contribute directly?"
+      "sourceQuestion": "What role does the census play in a national agricultural statistical system?"
     },
     {
       "id": "r07",
       "kind": "reworded",
-      "question": "How does a census of agriculture contribute to gender analysis?",
-      "expectedPrintedPage": 17,
+      "question": "In what ways do census results help analyse food security?",
+      "expectedPrintedPage": 15,
       "expectedParagraphs": [],
-      "sourceQuestion": "What gender-related role does the agricultural census play?"
+      "sourceQuestion": "How can the census inform food security analysis?"
     },
     {
       "id": "r08",
       "kind": "reworded",
-      "question": "Is the ten-yearly census enough to supply ongoing agricultural statistics?",
-      "expectedPrintedPage": 19,
+      "question": "How can the census serve as a starting point for evaluating a development project?",
+      "expectedPrintedPage": 18,
       "expectedParagraphs": [],
-      "sourceQuestion": "Can a decennial census replace current agricultural statistics?"
+      "sourceQuestion": "Why can a census provide a baseline for a development project?"
     },
     {
       "id": "r09",
       "kind": "reworded",
-      "question": "If a country wants a statistical farm register out of the census, what must be decided early in planning?",
-      "expectedPrintedPage": 21,
+      "question": "If a survey estimate does not agree with the census figure, what should be examined?",
+      "expectedPrintedPage": 19,
       "expectedParagraphs": [],
-      "sourceQuestion": "What early census-planning decision is needed if the census will establish a statistical farm register?"
+      "sourceQuestion": "What should analysts compare when census and survey estimates disagree?"
     },
     {
       "id": "r10",
       "kind": "reworded",
-      "question": "In what way does the 50x2030 Initiative draw on agricultural censuses?",
-      "expectedPrintedPage": 23,
+      "question": "What makes the census valuable for statistics on small areas such as districts?",
+      "expectedPrintedPage": 21,
       "expectedParagraphs": [],
-      "sourceQuestion": "How does the 50x2030 Initiative use the census of agriculture?"
+      "sourceQuestion": "Why is a census useful for small administrative areas?"
     },
     {
       "id": "r11",
       "kind": "reworded",
-      "question": "Which identification approach is proposed for matching holdings and households between the agricultural and population censuses?",
-      "expectedPrintedPage": 26,
+      "question": "Is there a single model of census coordination that all countries should follow?",
+      "expectedPrintedPage": 25,
       "expectedParagraphs": [],
-      "sourceQuestion": "What identifier strategy does WCA 2030 suggest when linking agricultural and population census units?"
+      "sourceQuestion": "Should every country coordinate its censuses in the same way?"
     },
     {
       "id": "r12",
       "kind": "reworded",
-      "question": "Does WCA 2030 advise attaching a complete agricultural module to the population census?",
+      "question": "How can the same household be matched in the population census and the agricultural census?",
+      "expectedPrintedPage": 26,
+      "expectedParagraphs": [],
+      "sourceQuestion": "How can planners link households across the two censuses?"
+    },
+    {
+      "id": "r13",
+      "kind": "reworded",
+      "question": "Should a complete agricultural module be attached to the population and housing census?",
       "expectedPrintedPage": 29,
       "expectedParagraphs": [],
       "sourceQuestion": "Is adding a full agriculture module to the population census generally recommended?"
     },
     {
-      "id": "r13",
-      "kind": "reworded",
-      "question": "How is the agricultural census connected to the economic census?",
-      "expectedPrintedPage": 34,
-      "expectedParagraphs": [],
-      "sourceQuestion": "Why can the agricultural census be related to the economic census?"
-    },
-    {
       "id": "r14",
       "kind": "reworded",
-      "question": "What is the notion of a household founded on?",
-      "expectedPrintedPage": 40,
+      "question": "What wording lets one questionnaire cover both agricultural and aquaculture holders?",
+      "expectedPrintedPage": 32,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the household concept based on?"
+      "sourceQuestion": "How can a joint agriculture and aquaculture questionnaire refer to both types of holder?"
     },
     {
       "id": "r15",
       "kind": "reworded",
-      "question": "Define plot.",
-      "expectedPrintedPage": 42,
+      "question": "Define the agricultural holding.",
+      "expectedPrintedPage": 39,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is a plot?"
+      "sourceQuestion": "What is an agricultural holding?"
     },
     {
       "id": "r16",
       "kind": "reworded",
-      "question": "What problem follows when some regions or kinds of holdings are left out of the census coverage?",
-      "expectedPrintedPage": 44,
+      "question": "How is a field separated from the rest of a parcel?",
+      "expectedPrintedPage": 42,
       "expectedParagraphs": [],
-      "sourceQuestion": "What downstream risk occurs when census coverage excludes some geographic areas or holding types?"
+      "sourceQuestion": "What distinguishes a field within a parcel?"
     },
     {
       "id": "r17",
       "kind": "reworded",
-      "question": "Which two reference periods does the census of agriculture use?",
-      "expectedPrintedPage": 45,
+      "question": "Is an enterprise that only processes agricultural produce counted as a holding?",
+      "expectedPrintedPage": 43,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the two main reference periods of the agricultural census?"
+      "sourceQuestion": "Does a unit that only processes crops qualify as an agricultural holding?"
     },
     {
       "id": "r18",
       "kind": "reworded",
-      "question": "Which topics should take priority in the content of the agricultural census?",
-      "expectedPrintedPage": 46,
+      "question": "What is lost from the statistics when the smallest holdings are left out?",
+      "expectedPrintedPage": 44,
       "expectedParagraphs": [],
-      "sourceQuestion": "What content should be prioritized in the agricultural census?"
+      "sourceQuestion": "What can be overlooked when very small holdings are excluded?"
     },
     {
       "id": "r19",
       "kind": "reworded",
-      "question": "Why is a sample-based structure survey not allowed to be called a census?",
-      "expectedPrintedPage": 50,
+      "question": "Why should the census timetable take elections into account?",
+      "expectedPrintedPage": 46,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why should a sample-based agricultural structure operation not be called a census under WCA 2030?"
+      "sourceQuestion": "Why should census planning consider election calendars?"
     },
     {
       "id": "r20",
       "kind": "reworded",
-      "question": "Describe the modular approach to census taking.",
-      "expectedPrintedPage": 51,
+      "question": "Into which phases is an agricultural census operation divided?",
+      "expectedPrintedPage": 47,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the modular approach?"
+      "sourceQuestion": "What are the three phases of an agricultural census?"
     },
     {
       "id": "r21",
       "kind": "reworded",
-      "question": "What is needed to link census data with administrative sources?",
-      "expectedPrintedPage": 54,
+      "question": "Why should a classical census keep the number of additional items small?",
+      "expectedPrintedPage": 50,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is essential for linking census and administrative data sources?"
+      "sourceQuestion": "Why limit additional items in a classical census?"
     },
     {
       "id": "r22",
       "kind": "reworded",
-      "question": "Under what conditions does a farm register work well as a census frame?",
-      "expectedPrintedPage": 54,
+      "question": "Who should be covered by the core module in a modular census?",
+      "expectedPrintedPage": 52,
       "expectedParagraphs": [],
-      "sourceQuestion": "When can a farm register be a good census frame?"
+      "sourceQuestion": "Which holdings should receive the core module?"
     },
     {
       "id": "r23",
       "kind": "reworded",
-      "question": "What does WCA 2030 say about mixing full enumeration with sampling?",
-      "expectedPrintedPage": 56,
+      "question": "What is meant by the frame of an agricultural census?",
+      "expectedPrintedPage": 54,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the WCA 2030 stance on combining complete and sample enumeration?"
+      "sourceQuestion": "What is an agricultural census frame?"
     },
     {
       "id": "r24",
       "kind": "reworded",
-      "question": "Why do census accuracy assessments need to be reported?",
-      "expectedPrintedPage": 58,
+      "question": "What makes an administrative register unsuitable as the census frame?",
+      "expectedPrintedPage": 55,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why should accuracy be evaluated and reported?"
+      "sourceQuestion": "Why might an administrative register be a poor census frame?"
     },
     {
       "id": "r25",
       "kind": "reworded",
-      "question": "Which safeguard does CAWI usually rely on to ensure the right holding answers?",
-      "expectedPrintedPage": 59,
+      "question": "What has to be documented when a country uses a flexible enumeration strategy?",
+      "expectedPrintedPage": 57,
       "expectedParagraphs": [],
-      "sourceQuestion": "What safeguard is usually used in CAWI for a specific holding?"
+      "sourceQuestion": "What must countries report when using flexible enumeration strategies?"
     },
     {
       "id": "r26",
       "kind": "reworded",
-      "question": "How should a holding be identified and located according to WCA 2030?",
-      "expectedPrintedPage": 60,
+      "question": "Describe paper-based (PAPI) interviewing.",
+      "expectedPrintedPage": 58,
       "expectedParagraphs": [],
-      "sourceQuestion": "What does WCA 2030 recommend for holding identification and location?"
+      "sourceQuestion": "What is pen and paper interviewing (PAPI)?"
     },
     {
       "id": "r27",
       "kind": "reworded",
-      "question": "What time is needed to establish an earth-observation based crop statistics system?",
-      "expectedPrintedPage": 64,
+      "question": "How can a web questionnaire stop the same holding from answering twice?",
+      "expectedPrintedPage": 59,
       "expectedParagraphs": [],
-      "sourceQuestion": "How long does WCA 2030 say an EO crop statistical system takes to set up?"
+      "sourceQuestion": "How can computer-assisted web interviewing (CAWI) prevent duplicate submissions?"
     },
     {
       "id": "r28",
       "kind": "reworded",
-      "question": "What does the decision tree say about items that change fast and have a reference period under six months?",
-      "expectedPrintedPage": 68,
+      "question": "How does Item 0101 suggest that holdings be located?",
+      "expectedPrintedPage": 60,
       "expectedParagraphs": [],
-      "sourceQuestion": "If an item changes quickly year to year and has a reference period of six months or less, what does the WCA 2030 decision tree imply?"
+      "sourceQuestion": "What does Item 0101 recommend for locating holdings?"
     },
     {
       "id": "r29",
       "kind": "reworded",
-      "question": "Which irrigation item is essential in WCA 2030?",
-      "expectedPrintedPage": 70,
+      "question": "What preparation is needed before field boundaries can be shown to enumerators during interviews?",
+      "expectedPrintedPage": 63,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the essential WCA 2030 irrigation item?"
+      "sourceQuestion": "What must teams prepare before using automated field boundaries in interviews?"
     },
     {
       "id": "r30",
       "kind": "reworded",
-      "question": "Name the essential items about work on the holding.",
-      "expectedPrintedPage": 72,
+      "question": "Where should items used to draw the sample for a supplementary module be collected?",
+      "expectedPrintedPage": 8,
       "expectedParagraphs": [],
-      "sourceQuestion": "Which work-on-the-holding items are essential?"
+      "sourceQuestion": "Where do items needed to select a sample for a supplementary module belong?"
     },
     {
       "id": "r31",
       "kind": "reworded",
-      "question": "What sector categories are used for holdings?",
-      "expectedPrintedPage": 78,
+      "question": "Which land items are classified as essential?",
+      "expectedPrintedPage": 69,
       "expectedParagraphs": [],
-      "sourceQuestion": "How does WCA 2030 classify holding sectors?"
+      "sourceQuestion": "Which three land items are essential?"
     },
     {
       "id": "r32",
       "kind": "reworded",
-      "question": "How is the main purpose of production assigned when a holding both sells and consumes its output?",
-      "expectedPrintedPage": 80,
+      "question": "Which Theme 6 items are essential?",
+      "expectedPrintedPage": 71,
       "expectedParagraphs": [],
-      "sourceQuestion": "If a holding both sells and consumes its produce, how is main purpose classified?"
+      "sourceQuestion": "Which items are essential in Theme 6?"
     },
     {
       "id": "r33",
       "kind": "reworded",
-      "question": "What is the typical way of gathering holding and parcel area data?",
-      "expectedPrintedPage": 82,
+      "question": "What coding system should be used to record where a holding is located?",
+      "expectedPrintedPage": 77,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the most common method for collecting holding and parcel areas?"
+      "sourceQuestion": "Which geographic codes should be used for holding locations?"
     },
     {
       "id": "r34",
       "kind": "reworded",
-      "question": "Under what circumstances is land not regarded as temporarily fallow?",
-      "expectedPrintedPage": 84,
+      "question": "In what way should the age of the agricultural holder be reported?",
+      "expectedPrintedPage": 78,
       "expectedParagraphs": [],
-      "sourceQuestion": "When is land not considered temporarily fallow?"
+      "sourceQuestion": "How should the holder’s age be recorded?"
     },
     {
       "id": "r35",
       "kind": "reworded",
-      "question": "How do you count area actually irrigated if land is irrigated and harvested two times in one year?",
-      "expectedPrintedPage": 89,
+      "question": "What land is included in the total area of the holding?",
+      "expectedPrintedPage": 81,
       "expectedParagraphs": [],
-      "sourceQuestion": "If the same land is irrigated and harvested twice in a year, how is area actually irrigated counted?"
+      "sourceQuestion": "Which land counts towards the total area of a holding?"
     },
     {
       "id": "r36",
       "kind": "reworded",
-      "question": "Why might associated temporary and permanent crop areas add up to more than the land area?",
-      "expectedPrintedPage": 92,
+      "question": "How many land use classes are recommended as a minimum?",
+      "expectedPrintedPage": 83,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why can the reported area of associated temporary and permanent crops exceed physical land area?"
+      "sourceQuestion": "How many basic land use classes does WCA 2030 recommend?"
     },
     {
       "id": "r37",
       "kind": "reworded",
-      "question": "What separates rearing an animal from working as an employee looking after it?",
-      "expectedPrintedPage": 95,
+      "question": "Define permanent crops.",
+      "expectedPrintedPage": 84,
       "expectedParagraphs": [],
-      "sourceQuestion": "How does WCA 2030 distinguish raising an animal from being employed to care for it?"
+      "sourceQuestion": "What are permanent crops?"
     },
     {
       "id": "r38",
       "kind": "reworded",
-      "question": "What is determined by Item 0901?",
-      "expectedPrintedPage": 98,
+      "question": "Under Item 0402, how is land planted several times in the year counted?",
+      "expectedPrintedPage": 89,
       "expectedParagraphs": [],
-      "sourceQuestion": "What does Item 0901 determine?"
+      "sourceQuestion": "How should repeated plantings on the same land be counted under Item 0402?"
     },
     {
       "id": "r39",
       "kind": "reworded",
-      "question": "What caution does WCA 2030 give about adding a community survey?",
-      "expectedPrintedPage": 102,
+      "question": "Why might the combined area of associated crops be larger than the plantation area?",
+      "expectedPrintedPage": 92,
       "expectedParagraphs": [],
-      "sourceQuestion": "What warning does WCA 2030 give about adding a community survey?"
+      "sourceQuestion": "Why can associated crop areas exceed the physical area of a plantation?"
     },
     {
       "id": "r40",
       "kind": "reworded",
-      "question": "Is it right to take crop and livestock figures from community leaders rather than from holdings?",
-      "expectedPrintedPage": 104,
+      "question": "What separates raising livestock from looking after animals for payment?",
+      "expectedPrintedPage": 95,
       "expectedParagraphs": [],
-      "sourceQuestion": "Should crop and livestock estimates be collected from community officials instead of holdings?"
+      "sourceQuestion": "How does raising an animal differ from being paid to care for it?"
     },
     {
       "id": "r41",
       "kind": "reworded",
-      "question": "What does a tabulation programme mean?",
-      "expectedPrintedPage": 107,
+      "question": "What is the difference between an employee and a contractor on the holding?",
+      "expectedPrintedPage": 100,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is a tabulation programme?"
+      "sourceQuestion": "How should enumerators distinguish employees from contractors?"
     },
     {
       "id": "r42",
       "kind": "reworded",
-      "question": "What is meant by a classification variable?",
-      "expectedPrintedPage": 108,
+      "question": "Under what conditions should a community-level survey accompany the census?",
+      "expectedPrintedPage": 102,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is a classification variable?"
+      "sourceQuestion": "When should a country add a community survey to its census?"
     },
     {
       "id": "r43",
       "kind": "reworded",
-      "question": "What makes tabulation by sex of holder complicated?",
-      "expectedPrintedPage": 114,
+      "question": "May community leaders supply crop and livestock figures instead of the holdings themselves?",
+      "expectedPrintedPage": 104,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why is tabulating sex of holder complex?"
+      "sourceQuestion": "Can community officials provide crop and livestock estimates in place of holdings?"
     },
     {
       "id": "r44",
       "kind": "reworded",
-      "question": "For what two purposes is community-level data used in tables?",
-      "expectedPrintedPage": 118,
+      "question": "In what main form should census results be presented?",
+      "expectedPrintedPage": 107,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the two main uses of community-level data in tabulation?"
+      "sourceQuestion": "What is the primary form for presenting agricultural census data?"
     },
     {
       "id": "r45",
       "kind": "reworded",
-      "question": "Which metadata standards does the WCA 2030 refer to?",
-      "expectedPrintedPage": 121,
+      "question": "At which geographic level should every census item be tabulated at least once?",
+      "expectedPrintedPage": 108,
       "expectedParagraphs": [],
-      "sourceQuestion": "What metadata standards are mentioned in WCA 2030?"
+      "sourceQuestion": "Which geographic breakdown should appear at least once for each census item?"
     },
     {
       "id": "r46",
       "kind": "reworded",
-      "question": "Which geographic value-added products are recommended for dissemination?",
-      "expectedPrintedPage": 123,
+      "question": "Why is the total area of a holding an imperfect indicator of farm size?",
+      "expectedPrintedPage": 113,
       "expectedParagraphs": [],
-      "sourceQuestion": "What value-added geographic products does WCA 2030 recommend?"
+      "sourceQuestion": "Why can total holding area be misleading as a measure of farm size?"
     },
     {
       "id": "r47",
       "kind": "reworded",
-      "question": "In which situations should the census operation make use of social media?",
-      "expectedPrintedPage": 125,
+      "question": "Whose information do the confidentiality rules for census tables protect?",
+      "expectedPrintedPage": 117,
       "expectedParagraphs": [],
-      "sourceQuestion": "When should social media be used in the census operation?"
+      "sourceQuestion": "Whose confidentiality must census tables protect?"
     },
     {
       "id": "r48",
       "kind": "reworded",
-      "question": "What should be kept in a census data archive?",
-      "expectedPrintedPage": 126,
+      "question": "What is the purpose of census metadata?",
+      "expectedPrintedPage": 121,
       "expectedParagraphs": [],
-      "sourceQuestion": "What should a census data archive include?"
+      "sourceQuestion": "What do census metadata explain?"
     },
     {
       "id": "r49",
       "kind": "reworded",
-      "question": "What is the reason for recording the respondent for an agricultural holding?",
-      "expectedPrintedPage": 137,
+      "question": "What reports should be published after a modular census?",
+      "expectedPrintedPage": 122,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why collect the respondent for the agricultural holding?"
+      "sourceQuestion": "Which reports should countries prepare when using a modular census?"
     },
     {
       "id": "r50",
       "kind": "reworded",
-      "question": "How does precision agriculture assist farmers?",
-      "expectedPrintedPage": 158,
+      "question": "Define census microdata.",
+      "expectedPrintedPage": 123,
       "expectedParagraphs": [],
-      "sourceQuestion": "What does precision agriculture help farmers do?"
+      "sourceQuestion": "What are census microdata?"
     },
     {
       "id": "r51",
       "kind": "reworded",
-      "question": "What is the Annex 4 definition of woodland under the forestry theme?",
-      "expectedPrintedPage": 170,
+      "question": "When two estimates conflict, what is the first step?",
+      "expectedPrintedPage": 126,
       "expectedParagraphs": [],
-      "sourceQuestion": "How does Annex 4 define woodland for Theme 11?"
+      "sourceQuestion": "What should analysts do first when estimates conflict?"
     },
     {
       "id": "r52",
       "kind": "reworded",
-      "question": "How should own-use production workers be handled under Theme 9?",
-      "expectedPrintedPage": 197,
+      "question": "Which national accounts unit is the agricultural holding equivalent to?",
+      "expectedPrintedPage": 130,
       "expectedParagraphs": [],
-      "sourceQuestion": "How are own-use production workers on holdings treated for WCA Theme 9?"
+      "sourceQuestion": "Which System of National Accounts (SNA) unit corresponds to an agricultural holding?"
     },
     {
       "id": "r53",
       "kind": "reworded",
-      "question": "Explain what an agriculture structure survey is.",
-      "expectedPrintedPage": 203,
+      "question": "Is a farm organic simply because it does not use synthetic inputs?",
+      "expectedPrintedPage": 155,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is an agriculture structure survey?"
+      "sourceQuestion": "Does avoiding synthetic inputs automatically make a farm organic?"
     },
     {
       "id": "r54",
       "kind": "reworded",
-      "question": "What are the primary aims of the agricultural census?",
-      "expectedPrintedPage": 7,
+      "question": "Which kinds of loans are not part of agricultural credit?",
+      "expectedPrintedPage": 162,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the main objectives of the census of agriculture?"
+      "sourceQuestion": "Which loans should be excluded from agricultural credit?"
     },
     {
       "id": "r55",
       "kind": "reworded",
-      "question": "Which items and themes from earlier programmes were dropped in the WCA 2030?",
-      "expectedPrintedPage": 10,
+      "question": "Define agroforestry.",
+      "expectedPrintedPage": 171,
       "expectedParagraphs": [],
-      "sourceQuestion": "Which themes and items were omitted from the WCA 2030?"
+      "sourceQuestion": "What is agroforestry?"
     },
     {
       "id": "r56",
       "kind": "reworded",
-      "question": "Explain the statistical farm register and the census role in building it.",
-      "expectedPrintedPage": 21,
+      "question": "Who counts as a dependent contractor?",
+      "expectedPrintedPage": 100,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is a statistical farm register and how does the agricultural census contribute to it?"
+      "sourceQuestion": "What is a dependent contractor?"
     },
     {
       "id": "r57",
       "kind": "reworded",
-      "question": "How does a reporting system differ from a census of agriculture?",
-      "expectedPrintedPage": 19,
+      "question": "What is the cut-off threshold of an agricultural census?",
+      "expectedPrintedPage": 44,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the difference between a reporting system and an agricultural census?"
+      "sourceQuestion": "What is a census cut-off threshold?"
     },
     {
       "id": "r58",
       "kind": "reworded",
-      "question": "Is it possible to run the agricultural and population censuses as one joint exercise?",
-      "expectedPrintedPage": 31,
+      "question": "What does the abbreviation WCA 2030 mean and which round of the programme is it?",
+      "expectedPrintedPage": 3,
       "expectedParagraphs": [],
-      "sourceQuestion": "Can the agricultural census and the population census be conducted as a single joint operation?"
+      "sourceQuestion": "What does WCA 2030 stand for, and which round is it?"
     },
     {
       "id": "r59",
       "kind": "reworded",
-      "question": "Explain the fishing module in a census of agriculture.",
-      "expectedPrintedPage": 35,
+      "question": "What is the role of agricultural surveys alongside the census?",
+      "expectedPrintedPage": 7,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is a fishing module in the context of the agricultural census?"
+      "sourceQuestion": "How do surveys complement an agricultural census?"
     },
     {
       "id": "r60",
       "kind": "reworded",
-      "question": "What counts as a non-household sector holding?",
-      "expectedPrintedPage": 78,
+      "question": "What does the 50x2030 Initiative aim to achieve?",
+      "expectedPrintedPage": 23,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is a non-household-sector holding?"
+      "sourceQuestion": "What is the goal of the 50x2030 Initiative?"
     },
     {
       "id": "r61",
       "kind": "reworded",
-      "question": "How do you identify the holder if the household head is not the holder?",
-      "expectedPrintedPage": 43,
+      "question": "How can the population census be used to construct the agricultural census frame?",
+      "expectedPrintedPage": 55,
       "expectedParagraphs": [],
-      "sourceQuestion": "How should the agricultural holder be identified when the household head and holder differ?"
+      "sourceQuestion": "How can a population census help build an agricultural census frame?"
     },
     {
       "id": "r62",
       "kind": "reworded",
-      "question": "What are the drawbacks of using a cut-off threshold?",
-      "expectedPrintedPage": 45,
+      "question": "What unit is enumerated in an aquaculture census?",
+      "expectedPrintedPage": 31,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the disadvantages of applying a cut-off threshold?"
+      "sourceQuestion": "What is the statistical unit of an aquaculture census?"
     },
     {
       "id": "r63",
       "kind": "reworded",
-      "question": "When should the agricultural census ideally be timed?",
-      "expectedPrintedPage": 46,
+      "question": "When does a holding belong to the household sector?",
+      "expectedPrintedPage": 78,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the recommended timing for the census of agriculture?"
+      "sourceQuestion": "What makes a holding part of the household sector?"
     },
     {
       "id": "r64",
       "kind": "reworded",
-      "question": "How is a census of agriculture carried out under the modular approach?",
-      "expectedPrintedPage": 51,
+      "question": "Define the agricultural holder.",
+      "expectedPrintedPage": 42,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the modular approach to conducting an agricultural census?"
+      "sourceQuestion": "Who is the agricultural holder?"
     },
     {
       "id": "r65",
       "kind": "reworded",
-      "question": "In what ways can registers and administrative data support an agricultural census?",
-      "expectedPrintedPage": 54,
+      "question": "Is one reference period used for every census item?",
+      "expectedPrintedPage": 45,
       "expectedParagraphs": [],
-      "sourceQuestion": "How can administrative records and registers be used in an agricultural census?"
+      "sourceQuestion": "Do all census items use the same reference periods?"
     },
     {
       "id": "r66",
       "kind": "reworded",
-      "question": "Which enumeration methods can be used in an agricultural census?",
-      "expectedPrintedPage": 58,
+      "question": "Must supplementary modules always be collected in a separate visit?",
+      "expectedPrintedPage": 53,
       "expectedParagraphs": [],
-      "sourceQuestion": "What methods of enumeration are used in agricultural censuses?"
+      "sourceQuestion": "Does a modular census always require a separate visit for supplementary modules?"
     },
     {
       "id": "r67",
       "kind": "reworded",
-      "question": "What is the total count of essential items in WCA 2030?",
-      "expectedPrintedPage": 66,
+      "question": "What needs checking before a census relies on administrative sources?",
+      "expectedPrintedPage": 54,
       "expectedParagraphs": [],
-      "sourceQuestion": "How many essential items are there in the WCA 2030?"
+      "sourceQuestion": "What should planners check before relying on administrative data?"
     },
     {
       "id": "r68",
       "kind": "reworded",
-      "question": "Which themes are made up solely of additional items?",
-      "expectedPrintedPage": 97,
+      "question": "How is the total area of a holding calculated with GIS?",
+      "expectedPrintedPage": 63,
       "expectedParagraphs": [],
-      "sourceQuestion": "Which themes have only additional items in the WCA 2030?"
+      "sourceQuestion": "How can a GIS estimate a holding’s total area?"
     },
     {
       "id": "r69",
       "kind": "reworded",
-      "question": "What is the purpose of collecting the sex of the agricultural holder?",
-      "expectedPrintedPage": 78,
+      "question": "Why would an additional item be collected from all holdings?",
+      "expectedPrintedPage": 67,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why is data on the sex of the agricultural holder collected?"
+      "sourceQuestion": "When might a country collect an additional item from every holding?"
     },
     {
       "id": "r70",
       "kind": "reworded",
-      "question": "How do land use and land cover differ?",
-      "expectedPrintedPage": 82,
+      "question": "What identification and location details are recorded under Item 0101?",
+      "expectedPrintedPage": 77,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the difference between land use and land cover?"
+      "sourceQuestion": "What does Item 0101 record for identification and location?"
     },
     {
       "id": "r71",
       "kind": "reworded",
-      "question": "Define land tenure and list the tenure types WCA 2030 recognises.",
-      "expectedPrintedPage": 87,
+      "question": "List the basic land use classes.",
+      "expectedPrintedPage": 83,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is land tenure and what types are recognised in the WCA 2030?"
+      "sourceQuestion": "What are the nine basic land use classes?"
     },
     {
       "id": "r72",
       "kind": "reworded",
-      "question": "How should the area of mixed and intercropped crops be measured?",
-      "expectedPrintedPage": 90,
+      "question": "When are meadows and pastures classed as permanent?",
+      "expectedPrintedPage": 85,
       "expectedParagraphs": [],
-      "sourceQuestion": "How are intercropped and mixed crops measured in the agricultural census?"
+      "sourceQuestion": "When are meadows and pastures permanent?"
     },
     {
       "id": "r73",
       "kind": "reworded",
-      "question": "How does the number of animals differ from the number of female breeding animals?",
-      "expectedPrintedPage": 95,
+      "question": "What is the difference between area planted and area harvested for temporary crops?",
+      "expectedPrintedPage": 90,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the difference between number of animals and number of female breeding animals?"
+      "sourceQuestion": "How do planted and harvested areas differ for temporary crops?"
     },
     {
       "id": "r74",
       "kind": "reworded",
-      "question": "Do Themes 7 and 8 include any essential items?",
-      "expectedPrintedPage": 97,
+      "question": "How are bees counted in the livestock items?",
+      "expectedPrintedPage": 95,
       "expectedParagraphs": [],
-      "sourceQuestion": "Are there essential items in Theme 7 or Theme 8?"
+      "sourceQuestion": "How should a holding report bees in its livestock count?"
     },
     {
       "id": "r75",
       "kind": "reworded",
-      "question": "How does WCA 2030 define aquaculture?",
-      "expectedPrintedPage": 86,
+      "question": "What services for agriculture are covered by Theme 7?",
+      "expectedPrintedPage": 72,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is aquaculture as defined in the WCA 2030?"
+      "sourceQuestion": "Which services does Theme 7 cover?"
     },
     {
       "id": "r76",
       "kind": "reworded",
-      "question": "What is the reason for collecting community-level information in the census?",
-      "expectedPrintedPage": 102,
+      "question": "Give examples of services provided by agricultural contractors.",
+      "expectedPrintedPage": 100,
       "expectedParagraphs": [],
-      "sourceQuestion": "Why is community-level data collected in the agricultural census?"
+      "sourceQuestion": "What services might an agricultural contractor provide?"
     },
     {
       "id": "r77",
       "kind": "reworded",
-      "question": "Through which channels should census results be disseminated?",
-      "expectedPrintedPage": 122,
+      "question": "Why is it cheap to collect community-level data during the census?",
+      "expectedPrintedPage": 103,
       "expectedParagraphs": [],
-      "sourceQuestion": "What are the recommended modes of disseminating agricultural census results?"
+      "sourceQuestion": "How can collecting community data during the census save money?"
     },
     {
       "id": "r78",
       "kind": "reworded",
-      "question": "Which ISIC categories fall within the scope of the census of agriculture?",
-      "expectedPrintedPage": 132,
+      "question": "How are respondents protected in public use files of microdata?",
+      "expectedPrintedPage": 124,
       "expectedParagraphs": [],
-      "sourceQuestion": "What ISIC categories are covered by the agricultural census scope?"
+      "sourceQuestion": "How do public use microdata files protect respondents?"
     },
     {
       "id": "r79",
       "kind": "reworded",
-      "question": "What reference age is recommended for the agricultural holder?",
-      "expectedPrintedPage": 139,
+      "question": "Which non-farm activities of the household are reported under Item 0111?",
+      "expectedPrintedPage": 81,
       "expectedParagraphs": [],
-      "sourceQuestion": "What is the recommended age reference for the agricultural holder?"
+      "sourceQuestion": "What activities besides farming can a household report under Item 0111?"
     },
     {
       "id": "r80",
       "kind": "reworded",
-      "question": "Which frames are suitable for the household sector in an agricultural census?",
-      "expectedPrintedPage": 55,
+      "question": "How are census crop areas used as a benchmark for current estimates?",
+      "expectedPrintedPage": 19,
       "expectedParagraphs": [],
-      "sourceQuestion": "What types of frames can be used for the household sector in an agricultural census?"
+      "sourceQuestion": "How can census data serve as a benchmark for current crop area estimates?"
     },
     {
       "id": "n01",

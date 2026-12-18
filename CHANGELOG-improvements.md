@@ -408,3 +408,13 @@ One commit covers these tasks because the pieces depend on each other (the eval 
   periods…" → "What is a census of agriculture?"). `eval-baseline.json` reset to 0.857.
 - Gold r68 reworded again (it now duplicated a bank question verbatim). OD.2/OD.4 tests that need
   flagged rows now skip when the bank has none.
+
+### Follow-up — gold set rebuilt for the new bank; Q&A threshold 0.80 → 0.85
+
+- The 80 reworded gold questions now paraphrase 80 evenly spaced rows of the new bank
+  (`scripts/dev/gold-data.ts`, regenerated with `scripts/dev/build-gold.ts`); new and short items unchanged.
+  At the old threshold this measures 90.0 % recall@5 (the 85.7 % above was mostly the old gold set).
+- `QA_THRESHOLD` 0.80 → 0.85: gold recall@5 **90.0 % → 91.4 %** (reworded 90.0 → 91.3, new 90.0 → 92.5,
+  short 90.0 → 90.0); recall@1 83.6 → 81.4 %. It blocks three wrong curated rows that scored 0.80–0.84 and loses one right one
+  (r52 falls through to document search, which misses). Curated answers on the gold set 72 → 53. False
+  answers unchanged (0/60, 2/36, 2/36). `eval-baseline.json` set to 0.914.
